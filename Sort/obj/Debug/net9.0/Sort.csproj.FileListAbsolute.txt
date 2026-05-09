@@ -1,0 +1,14 @@
+/Users/macbook/Sort/Sort/bin/Debug/net9.0/Sort
+/Users/macbook/Sort/Sort/bin/Debug/net9.0/Sort.deps.json
+/Users/macbook/Sort/Sort/bin/Debug/net9.0/Sort.runtimeconfig.json
+/Users/macbook/Sort/Sort/bin/Debug/net9.0/Sort.dll
+/Users/macbook/Sort/Sort/bin/Debug/net9.0/Sort.pdb
+/Users/macbook/Sort/Sort/obj/Debug/net9.0/Sort.GeneratedMSBuildEditorConfig.editorconfig
+/Users/macbook/Sort/Sort/obj/Debug/net9.0/Sort.AssemblyInfoInputs.cache
+/Users/macbook/Sort/Sort/obj/Debug/net9.0/Sort.AssemblyInfo.cs
+/Users/macbook/Sort/Sort/obj/Debug/net9.0/Sort.csproj.CoreCompileInputs.cache
+/Users/macbook/Sort/Sort/obj/Debug/net9.0/Sort.dll
+/Users/macbook/Sort/Sort/obj/Debug/net9.0/refint/Sort.dll
+/Users/macbook/Sort/Sort/obj/Debug/net9.0/Sort.pdb
+/Users/macbook/Sort/Sort/obj/Debug/net9.0/Sort.genruntimeconfig.cache
+/Users/macbook/Sort/Sort/obj/Debug/net9.0/ref/Sort.dll
